@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Adventist Health System SL | Computer Training Program</title>
+<meta name="description" content="Adventist Health System SL, Waterloo Hospital – Computer Training Program. Check your results and certificate online.">
+<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0b2a5b">
+<link rel="icon" href="assets/icons/icon-192.png"><link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="AHS"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="format-detection" content="telephone=no">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+
+<div id="splash">
+  <div id="splashSlides" aria-hidden="true"></div><div class="splash-shade"></div>
+  <div class="splash-content">
+    <img class="logo xl splash-logo" src="assets/images/school-logo.png" alt="" onerror="this.style.display='none'">
+    <h1>ADVENTIST HEALTH SYSTEM SL</h1>
+    <div class="gold-line"></div>
+    <p class="hosp">WATERLOO HOSPITAL</p>
+    <p class="tag">Empowering Lives Through Technology</p>
+    <p class="sub">Computer Training Program</p>
+    <div class="bar"><i></i></div><p class="sub">Loading…</p>
+  </div>
+</div>
+
+<!-- LANDING -->
+<div id="v-landing" class="view hidden">
+  <div id="slides" aria-hidden="true"></div><div class="shade"></div>
+  <header class="lp-top">
+    <div class="brand"><img src="assets/images/school-logo.png" alt="" onerror="this.style.display='none'"><div><b>ADVENTIST HEALTH SYSTEM SL</b><small>Waterloo Hospital</small></div></div>
+    <nav><a href="#" id="lpStaff">Staff Login</a><button class="btn gold sm" id="lpStudentTop">Check Result</button></nav>
+  </header>
+  <section class="lp-hero">
+    <span class="chip">Computer Training Program</span>
+    <h1>Empowering Lives<br>Through Technology</h1>
+    <div class="gold-line left"></div>
+    <p>One-year Microsoft Office training in Windows, Word, Excel, Access, PowerPoint, Publisher and the Internet. Students can view their results and, on completion, their certificate online.</p>
+    <div class="lp-cta">
+      <button class="btn gold lg" id="lpStudent">🎓 Check My Result</button>
+      <button class="btn outline lg" id="lpLogin">🔐 Staff Portal</button>
+    </div>
+  </section>
+  <footer class="lp-foot">
+    <div id="chips" class="chips"></div>
+    <div class="copy">© <span id="yr"></span> Adventist Health System SL · Waterloo Hospital <a class="installBtn hidden">📲 Install App</a></div>
+  </footer>
+</div>
+
+<!-- LOGIN -->
+<div id="v-login" class="view hidden">
+  <div class="login-art"><div id="loginSlides" class="auth-slides" aria-hidden="true"></div><div class="auth-shade"></div><div class="auth-content"><img class="logo xl" src="assets/images/school-logo.png" alt="" onerror="this.style.display='none'"><h2>ADVENTIST HEALTH SYSTEM SL</h2><p class="hosp">WATERLOO HOSPITAL</p><p>Computer Training Program</p></div></div>
+  <div class="login-box">
+    <form id="loginForm" class="card" autocomplete="off">
+      <button type="button" class="card-close" id="loginClose" aria-label="Close">×</button>
+      <img class="logo card-logo" src="assets/images/school-logo.png" alt="AHS logo" onerror="this.style.display='none'"><div class="card-brand">ADVENTIST HEALTH SYSTEM SL<small>WATERLOO HOSPITAL</small></div>
+      <h2 id="lTitle">Sign In</h2><p class="muted" id="lSub">Select your role to continue</p>
+      <label>Role</label>
+      <select id="lRole"><option>Main Admin</option><option>Admin</option><option>Tutor</option><option>Student</option></select>
+      <div id="lStaff"><label>Username</label><div class="icon-field"><span class="field-icon">👤</span><input id="lUser"></div><label>Password</label><div class="password-field"><span class="field-icon">🔒</span><input id="lPass" type="password"><button type="button" class="password-toggle" data-toggle-password="lPass" aria-label="Show password">👁</button></div></div>
+      <div id="lStud" class="hidden">
+        <label>Student ID Number</label><input id="sId" placeholder="e.g. CS100" inputmode="numeric" autocomplete="off">
+        <label>Year</label><select id="sYear"><option value="">Loading years…</option></select>
+        <label>Program</label><select id="sProg"><option>All Programs</option></select>
+      </div>
+      <p id="lErr" class="err"></p>
+      <button class="btn" id="lBtn">Login</button>
+      <p id="regLink" class="center hidden">No account? <a href="#" id="goReg">Register here</a></p>
+      <button type="button" class="btn gold installBtn hidden" style="margin-top:14px">📲 Download the AHS App</button>
+    </form>
+  </div>
+</div>
+
+<!-- REGISTER -->
+<div id="v-register" class="view hidden">
+  <div class="login-art register-art"><div id="registerSlides" class="auth-slides" aria-hidden="true"></div><div class="auth-shade"></div><div class="auth-content"><img class="logo xl" src="assets/images/school-logo.png" alt="" onerror="this.style.display='none'"><h2>ADVENTIST HEALTH SYSTEM SL</h2><p class="hosp">WATERLOO HOSPITAL</p><p>Computer Training Program</p></div></div>
+  <div class="login-box solo">
+  <form id="regForm" class="card" autocomplete="off">
+    <button type="button" class="card-close" id="registerClose" aria-label="Close">×</button>
+    <img class="logo card-logo" src="assets/images/school-logo.png" alt="AHS logo" onerror="this.style.display='none'"><div class="card-brand">ADVENTIST HEALTH SYSTEM SL<small>WATERLOO HOSPITAL</small></div>
+    <h2 id="rTitle">Staff Registration</h2><p class="muted" id="rSub">Admin and Tutor accounts require approval.</p>
+    <label>Full Name</label><input id="rName" required>
+    <label>Username</label><input id="rUser" required>
+    <label>Password (min 6 characters)</label><div class="password-field"><span class="field-icon">🔒</span><input id="rPass" type="password" required minlength="6"><button type="button" class="password-toggle" data-toggle-password="rPass" aria-label="Show password">👁</button></div>
+    <div id="rRoleBox"><label>Role</label><select id="rRole"><option>Admin</option><option>Tutor</option></select></div>
+    <p id="rMsg" class="err"></p>
+    <button class="btn" id="rBtn">Register</button>
+    <p class="center">Already have an account? <a href="#" id="regLogin">Login here</a></p>
+  </form></div></div>
+
+<!-- STUDENT RESULT -->
+<div id="v-student" class="view hidden">
+  <div class="student-bg"><div id="studentSlides" class="auth-slides" aria-hidden="true"></div><div class="auth-shade"></div></div>
+  <header class="plainbar"><img class="logo sm" src="assets/images/school-logo.png" alt="" onerror="this.style.display='none'"><b>Adventist Health System SL</b><button class="btn ghost sm" id="stBack">← Back</button></header>
+  <div class="wrap" id="stBody"></div>
+</div>
+
+<!-- APP -->
+<div id="v-app" class="view hidden">
+  <div id="appSlides" class="app-slides" aria-hidden="true"></div><div class="app-shade"></div>
+  <header class="topbar"><button id="menuBtn" aria-label="Menu">☰</button><img class="logo sm" src="assets/images/school-logo.png" alt="" onerror="this.style.display='none'"><b>Adventist Health System SL</b><button class="top-profile" id="topProfileBtn" type="button" aria-label="Open profile"><img id="topAvatar" class="avatar" src="assets/images/school-logo.png" alt=""><span id="topUserName"></span></button></header>
+  <div id="overlay"></div>
+  <aside id="sidebar">
+    <div class="sb-head"><img class="logo md" src="assets/images/school-logo.png" alt="" onerror="this.style.display='none'"><h3>ADVENTIST HEALTH SYSTEM SL<br><span>WATERLOO HOSPITAL</span></h3></div>
+    <nav>
+      <a data-p="home" class="active">🏠 Home</a>
+      <a data-p="results">📝 Enter Results</a>
+      <a data-p="reports" id="navReports" class="hidden">📊 Reports</a>
+      <a data-p="admin" id="navAdmin" class="hidden">🛡️ Admin Control Panel</a>
+      <a class="installBtn hidden">📲 Install App</a>
+    </nav>
+    <div class="sb-bottom">
+      <div class="sb-profile"><button id="profileBtn" type="button" aria-label="Open profile"><img id="uAvatar" class="avatar" src="assets/images/school-logo.png" alt=""><span><b id="uName"></b><small id="uRole"></small></span></button></div>
+      <a id="logout">🚪 Logout</a>
+    </div>
+  </aside>
+  <main>
+    <div class="pagehead"><div><h1>ADVENTIST HEALTH SYSTEM SL</h1><span>Waterloo Hospital · Computer Training Program</span></div><button class="top-profile" id="pageProfileBtn" type="button" aria-label="Open profile"><span><b id="pageUserName"></b><small id="pageUserRole"></small></span><img id="pageAvatar" class="avatar" src="assets/images/school-logo.png" alt=""></button></div>
+    <section id="p-home">
+      <div class="hero"><img class="hlogo" src="assets/images/school-logo.png" alt="" onerror="this.style.display='none'"><div><span class="chip" id="today"></span><h2 id="welcome"></h2><p class="hero-description">This system manages student records and Microsoft Office training results. It grades automatically, calculates final averages by year and issues professional, printable certificates once a student has completed the program.</p></div></div>
+      <div class="stats" id="stats"></div>
+      <h3 class="sec">Quick Actions</h3>
+      <div class="qa"><button class="btn" data-go="results">📝 Enter / View Results</button><button class="btn gold hidden" id="qaAdmin" data-go="admin">🛡️ Admin Control Panel</button></div>
+      <h3 class="sec">Training Programs</h3>
+      <div class="progs"><div><i>🪟</i>Microsoft Windows</div><div><i>📄</i>Microsoft Word</div><div><i>📊</i>Microsoft Excel</div><div><i>🗄️</i>Microsoft Access</div><div><i>📽️</i>Microsoft PowerPoint</div><div><i>📰</i>Microsoft Publisher</div><div><i>🌐</i>Internet</div></div>
+      <div class="two">
+        <div class="card wide"><h3>Grading Scale</h3>
+          <div class="gs"><span class="b Distinction">75 – 100</span> Distinction</div><div class="gs"><span class="b Credit">65 – 74</span> Credit</div><div class="gs"><span class="b Pass">50 – 64</span> Pass</div><div class="gs"><span class="b Fail">0 – 49</span> Fail</div>
+          <p class="muted" style="font-size:.85rem">Final Grade = total of all 7 programs ÷ 7. It appears only when all seven scores are entered. A certificate is issued only when all seven are entered and the final grade is a Pass or better.</p></div>
+        <div class="card wide"><h3>How it works</h3><ol class="steps"><li>Choose the year and enter each student's grade per program.</li><li>The system interprets each score automatically.</li><li>When all 7 are in, the final grade is calculated.</li>        <li>The student opens the certificate online with their ID and year. Staff can print it as an image, PDF or on paper.</li></ol></div>
+      </div>
+      <div class="card wide"><h3>Why this system?</h3><ul class="ticks"><li>Automatic grade interpretation and final average</li><li>Results kept separately for each year</li><li>Certificates unlock only after the program is completed</li><li>Secure, role-based access to confidential results</li>      <li>Students view results with their Student ID and year</li><li>Professional A4 certificates with the signatories chosen by the Main Admin</li></ul></div>
+    </section>
+    <section id="p-results" class="hidden">
+      <div class="toolbar">
+        <input id="search" placeholder="🔍 Search by Student ID or Name">
+        <select id="yearFilter" title="Year"></select>
+        <button class="btn action-btn" id="addBtn" title="Add Grade"><span class="action-icon">➕</span><span class="action-text">+ Add Grade</span></button>
+        <button class="btn action-btn" id="performanceImg" title="Performance as Image"><span class="action-icon">🖼️</span><span class="action-text">Performance as Image</span></button>
+        <button class="btn gold action-btn" id="performancePdf" title="Performance as PDF"><span class="action-icon">📄</span><span class="action-text">Performance as PDF</span></button>
+        <button class="btn action-btn" id="bulkStatements" title="All Statements PDF"><span class="action-icon">📄</span><span class="action-text">All Statements PDF</span></button>
+        <button class="btn gold action-btn" id="bulkCertificates" title="All Certificates PDF"><span class="action-icon">🎓</span><span class="action-text">All Certificates PDF</span></button>
+      </div>
+      <div class="tablewrap"><table class="tbl" id="stuTbl"><thead></thead><tbody></tbody></table></div>
+      <div id="performanceReport" class="performance-report" aria-hidden="true"></div>
+    </section>
+    <section id="p-reports" class="hidden">
+      <div class="report-toolbar"><select id="reportYear" title="Report Year"></select><button class="btn" id="printReport">🖨️ Print Report</button></div>
+      <div id="reportBody" class="report-body"></div>
+    </section>
+    <section id="p-admin" class="hidden">
+      <div class="admin-head"><div class="admin-icon">🛡️</div><div><h2>Admin Control Panel</h2><p>Manage grading access, certificate designs, academic years and user accounts.</p></div></div>
+      <div class="stats" id="adminStats"></div>
+      <div class="tabs" id="adminTabs" role="tablist">
+        <button type="button" class="tab active" data-tab="grading" role="tab">📝 Grading</button>
+        <button type="button" class="tab" data-tab="certs" role="tab">🎓 Certificates</button>
+        <button type="button" class="tab" data-tab="users" role="tab">👥 Users</button>
+      </div>
+      <div class="tabpane" id="tab-grading">
+        <div class="panel">
+          <div class="panel-head"><div><h3>Grade Entry Portal</h3><p>Control whether assigned staff can add, edit or delete grades.</p></div><span class="status-pill" id="portalStatus">Checking…</span></div>
+          <div class="panel-body portal-row">
+            <p class="muted portal-note">When the portal is <b>closed</b>, only the Main Admin can enter or change grades. When it is <b>open</b>, staff who have the “Enter Grades” responsibility can work.</p>
+            <button class="btn" id="gradingToggle">Loading…</button>
+          </div>
+        </div>
+      </div>
+      <div class="tabpane hidden" id="tab-certs">
+        <div class="panel">
+          <div class="panel-head"><div><h3>Certificate Templates</h3><p>Choose one of 10 designs for each academic year. Every design is A4 landscape on a white background.</p></div></div>
+          <div class="panel-body">
+            <div class="tpl-bar"><div class="tpl-year"><label for="tplYear">Academic year</label><select id="tplYear"></select></div><button type="button" class="btn ghost" id="tplPreview">👁️ Preview</button><button type="button" class="btn gold" id="tplApply">✔ Use for this year</button></div>
+            <div class="tpl-gallery" id="tplGallery"></div>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><div><h3>Academic Years &amp; Signatories</h3><p>Each year has its own course period, issue date, signatories and certificate template.</p></div><button class="btn" id="addYear">＋ Add / Edit Year</button></div>
+          <div class="tablewrap"><table class="tbl"><thead><tr><th>Year</th><th>Course Period</th><th>Issue Date</th><th>Signatory 1</th><th>Signatory 2</th><th>Template</th><th>Actions</th></tr></thead><tbody id="yearBody"></tbody></table></div>
+        </div>
+      </div>
+      <div class="tabpane hidden" id="tab-users">
+        <div class="panel">
+          <div class="panel-head"><div><h3>User Accounts</h3><p>Approve new staff, assign responsibilities or remove accounts.</p></div></div>
+          <div class="tablewrap"><table class="tbl"><thead><tr><th>User ID</th><th>Full Name</th><th>Username</th><th>Role</th><th>Status</th><th>Responsibilities</th><th>Registered</th><th>Actions</th></tr></thead><tbody id="userBody"></tbody></table></div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<!-- Modals -->
+<div id="modal" class="modal hidden"><div class="mbox" id="mbox" role="dialog" aria-modal="true"></div></div>
+<div id="certModal" class="modal hidden"><div class="certwrap">
+  <div class="certview"><div id="certSizer"><div id="certScale"><div id="cert"></div></div></div></div>
+  <div class="certbar">
+    <div class="zoombar" role="group" aria-label="Zoom"><button type="button" id="cZoomOut" aria-label="Zoom out">−</button><span id="cZoomVal">Fit</span><button type="button" id="cZoomIn" aria-label="Zoom in">+</button><button type="button" id="cFit">Fit</button></div>
+    <button class="btn" id="cImg">🖼️ Print as Image</button><button class="btn" id="cPdf">📄 Save as PDF</button>
+    <button class="btn" id="cPrint">🖨️ Print</button><button class="btn gold hidden" id="cSwitch"></button><button class="btn ghost" id="cClose">Close</button>
+  </div>
+  <p class="certtip">Tip: use + / − to zoom and drag to move around. Turn your phone sideways for a larger view.</p></div></div>
+<div id="dlg" class="modal dlg hidden" role="alertdialog" aria-modal="true" aria-labelledby="dlgTitle" aria-describedby="dlgMsg"><div class="dlgbox" id="dlgBox"></div></div>
+<div id="loader" aria-hidden="true"></div>
+<noscript><p style="padding:20px;text-align:center">Please enable JavaScript to use this system.</p></noscript>
+<style id="pageStyle"></style>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.31/jspdf.plugin.autotable.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body></html>
